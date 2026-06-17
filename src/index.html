@@ -1,0 +1,269 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>Kahin Bhi</title>
+
+</head>
+<body>
+      <header class="sticky top-0 bg-white shadow-md z-20">
+          <nav class="navbar flex items-center justify-between py-4 px-6 mx-4 sm:mx-36">
+            <a href="#" class="flex items-center gap-2">
+              <img class="h-12 text-amber-500" src="../assets/logo.png" alt="Kahin Bhi Logo"> <span class="text-amber-600 font-bold">Kahin Bhi</span>
+            </a>
+            <ul class="list-items hidden md:flex sm:items-center sm:justify-between gap-4 sm:gap-8">
+              <li class="items"><a href="# active">Home</a></li>
+              <li class="items"><a href="#about">About</a></li>
+              <li class="items"><a href="#gallery">Gallery</a></li>
+              <li class="items"><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="hidden sm:block bg-amber-600 border text-white shadow-md hover:bg-white hover:text-amber-600 hover:border-amber-600 px-4 py-2 rounded-md">Contact</a>
+            <button class="block md:hidden text-amber-600 p-2 rounded-md" onclick="document.getElementById('mobileMenu').classList.toggle('hidden'); document.getElementById('mobileMenu').classList.toggle('flex')"><i class="fa fa-bars" aria-hidden="true"></i></button>
+          </nav>
+            <div id="mobileMenu" class="hidden flex-col sm:hidden bg-white border-t border-gray-100 px-6 py-4 gap-4">
+            <a href="#" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="w-fit bg-amber-600 border text-white shadow-md hover:bg-white hover:text-amber-600 hover:border-amber-600 px-4 py-2 rounded-md"">Book Table</a>
+          </div>
+</header>
+<section class="home relative sm:h-[70vh] bg-cover bg-center bg-[url('../assets/mobile-home-bg.png')] sm:bg-[url('../assets/home-bg.png')] flex items-center justify-center  bg-black/50">
+  <div class="absolute inset-0 bg-black/50"></div>
+  <div class=" relative z-10 text-center text-white flex flex-col items-center justify-center">
+    <h1 class="text-xl sm:text-4xl font-bold mb-2 mt-4 sm:mb-4">Welcome to Kahin Bhi</h1>
+    <p class="text-[0.765rem] sm:text-lg mb-2 sm:mb-6 p-4">Discover the world with us. Explore, experience, and enjoy every moment.</p>
+    <a href="#" class="w-fit hidden sm:block bg-white text-amber-500 text-[0.765rem] sm:text-xl px-4 sm:px-6 py-2 sm:py-3 mb-4 rounded-full font-semibold hover:bg-gray-200 transition duration-300">Get Started</a>
+  </div>
+</section>
+
+<section class="p-4">
+  <div class="grid sm:grid-cols-3 justify-center items-center gap-4 mx-4 sm:mx-36">
+    <div class="flex flex-col items-center text-center gap-2 mb-4">
+      <span class="text-amber-500 text-4xl bg-[#f5e6c55c] p-4 rounded-md"><i class="fa fa-leaf" aria-hidden="true"></i></span>
+      <h1 class="font-bold text-gray-700">Fresh Ingredients</h1>
+      <p class="text-gray-600">Organic and locally sourced produce.</p>
+    </div>
+    <div class = "flex flex-col items-center text-center gap-2 mb-4">
+      <span class="text-amber-500 text-4xl bg-[#f5e6c55c] p-4 rounded-md"><i class="fa-solid fa-ranking-star"></i></span>
+      <h1 class="font-bold text-gray-700">Artisan Quality</h1>
+      <p class="text-gray-600">Hand Crafted by experienced chefs.</p>
+    </div>
+    <div class="flex flex-col items-center text-center gap-2 mb-4">
+      <span class="text-amber-500 text-4xl bg-[#f5e6c55c] p-4 rounded-md"><i class="fa fa-cutlery" aria-hidden="true"></i></span>
+      <h1 class="font-bold text-gray-700">Unique Recipes</h1>
+      <p class="text-gray-600">Traditional Flavour with a modern twist.</p>
+    </div>
+  </div>
+</section>
+
+<section= id="about">
+  <div class="p-4 m-4 sm:m-12">
+    <h1 class = "bg-[#f5e0b1] text-amber-600 shadow-md px-4 py-2  rounded-full w-fit ml-3 sm:ml-8"><span>Our Story</span></h1>
+    <div class="flex flex-col-reverse md:grid md:grid-cols-12 justify-between items-start gap-4 sm:gap-12 sm:m-4">
+        <div class="block py-4 sm:p-4 col-span-7">
+          <h1 class="text-xl md:text-2xl sm:text-5xl font-bold mb-4">More than just a restaurant, it's a neighborhood ritual.</h1>
+          <p class="text-gray-600">Founded on the simple belief that good food shouldn't be complicated, 'kahin bhi' 
+            (meaning "anywhere") is designed to feel like home, no matter where you're from. We source local, cook with heart,
+            and serve with a smile.
+          </p>
+          <div class="flex sm:flex flex-col justify-start md:justify-between items-start md:items-start mt-8 sm:mr-4 gap-4 sm:gap-8">
+            <div>
+              <h2  class="text-xl font-bold text-amber-600 mb-2">Local Roots</h2>
+              <p class="text-gray-600">90% of our ingredients come from farmers within 50 miles.</p>
+            </div>
+            <div>
+              <h2 class="text-xl font-bold text-amber-600 mb-2">Crafted Daily</h2>
+              <p class="text-gray-600">Every sauce, bread, and pastry is made from scratch every morning.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-end items-center col-span-5 mt-8 sm:mt-0">
+          <img src="../assets/about.png" class="rounded-md" alt="">
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class = "bg-[#fbfaf9] pt-5 pb-5" id="gallery">
+ <div class="p-4 sm:m-12">
+    <div class="flex flex-col items-center text-center gap-4">
+      <h1 class="text-center text-xl sm:text-2xl md:text-3xl font-bold">Featured Favorites</h1>
+      <p>Our most loved dishes, hand-picked by our chef to give you the perfect taste of 'kahin bhi'.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12 m-4 gap-6">
+      <div class="md:col-span-4 bg-white shadow-md rounded-md overflow-hidden">
+        <div class="relative overflow-hidden">
+          <img src="../assets/1.png" alt="" class="w-full rounded-md transition-all duration-500 ease-in-out hover:translate-y-1">
+          <span class="absolute bg-[#f5e0b1] text-amber-600 shadow-md px-3 py-1 text-[0.725rem] rounded-full w-fit top-3 left-5 z-10">Signature</span>
+        </div>
+        <div class="p-4">
+          <div class="flex justify-between items-start p-2">
+            <h2 class="text-black text-[1rem] sm:text-[1.25rem] font-bold">Truffle Mushroom Risotto</h2>
+            <span class="text-amber-600 font-bold text-[1rem] sm:text-[1.25rem]">$22</span>
+          </div>
+          <p class="text-gray-700 p-2">Creamy Arborio rice with wild forest mushrooms, finished with white truffle oil and aged parmesan.</p>
+          <div class="border-t-2 border-[#c3beb9] mt-4 p-2">
+            <div class="mt-4  flex justify-between items-start text-gray-700">
+              <button class=""><i class="fa fa-heart-o" aria-hidden="true"></i></button>
+               <a href="#">Details <span><i class="fa fa-angle-right" aria-hidden="true"></i></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="md:col-span-4 bg-white shadow-md rounded-md overflow-hidden">
+        <div class="relative overflow-hidden">
+          <img src="../assets/2.png" alt="" class="w-full rounded-md transition-all duration-500 ease-in-out hover:translate-y-1">
+          <span class="absolute bg-[#f5e0b1] text-amber-600 shadow-md px-3 py-1 text-[0.725rem] rounded-full w-fit top-3 left-5 z-10">Popular</span>
+        </div>
+        <div class="p-4">
+          <div class="flex justify-between items-start p-2">
+            <h2 class="text-black text-[1rem] sm:text-[1.25rem] font-bold">Wild Salmon Confit</h2>
+            <span class="text-amber-600 font-bold text-[1rem] sm:text-[1.25rem]">$28</span>
+          </div>
+          <p class="text-gray-700 p-2">Slow-cooked Atlantic salmon served with asparagus spears, charred lemon, and a dill-butter sauce.</p>
+          <div class="border-t-2 border-[#c3beb9] mt-4 p-2">
+            <div class="mt-4  flex justify-between items-start text-gray-700">
+              <button class=""><i class="fa fa-heart-o" aria-hidden="true"></i></button>
+               <a href="#">Details <span><i class="fa fa-angle-right" aria-hidden="true"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="md:col-span-4 bg-white shadow-md rounded-md overflow-hidden">
+        <div class="relative overflow-hidden">
+          <img src="../assets/3.png" alt="" class="w-full rounded-md  transition-all duration-500 ease-in-out hover:translate-y-1">
+          <span class="absolute bg-[#f5e0b1] text-amber-600 shadow-md px-3 py-1 text-[0.725rem] rounded-full w-fit top-3 left-5 z-10">Vegan</span>
+        </div>
+        <div class="p-4">
+          <div class="flex justify-between items-start p-2">
+            <h2 class="text-black text-[1rem] sm:text-[1.25rem] font-bold">Artisan Mezze Platter</h2>
+            <span class="text-amber-600 font-bold text-[1rem] sm:text-[1.25rem]">$16</span>
+          </div>
+
+          <p class="text-gray-700 p-2">House-made hummus, roasted red pepper dip, marinated olives, and warm sourdough bread.</p>
+          <div class="border-t-2 border-[#c3beb9] mt-4 p-2">
+            <div class="mt-4  flex justify-between items-start text-gray-700">
+              <button class=""><i class="fa fa-heart-o" aria-hidden="true"></i></button>
+               <a href="#">Details <span><i class="fa fa-angle-right" aria-hidden="true"></i></span></a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="flex justify-center items-center mt-10">
+      <button class="bg-white border border-amber-700 text-amber-700 hover:bg-amber-600 hover:text-white hover:border-white px-6 py-2 rounded-full">Explore</button>
+    </div>
+ </div>
+</section>
+
+<section>
+  <div class="p-4 m-4 sm:m-12">
+    <div class="flex items-start gap-4 p-2">
+      <h1 class="text-center text-xl sm:text-2xl md:text-3xl font-bold">The Vibe</h1>
+    </div>
+    <div class="p-2 flex justify-between items-start gap-4sm:gap-12">
+      <p >Take a peek inside our kitchen and dining room. Every corner is designed for comfort.</p>
+      <a href="" class="text-amber-600">View all <span class="ml-2"><i class="fa fa-angle-double-right" aria-hidden="true"></i></span></a>
+    </div>
+    <!-- card -->
+     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 p-2 mt-8 mb-8">
+        <div class=" overflow-hidden rounded-2xl ">
+          <img src="../assets/4.jpg" alt="" class="rounded-2xl transition-all duration-500 ease-in-out hover:translate-y-1 w-full">
+        </div>
+        <div class=" overflow-hidden rounded-2xl ">
+          <img src="../assets/5.jpg" alt="" class="rounded-2xl transition-all duration-500 ease-in-out hover:translate-y-1 w-full">
+        </div>
+        <div class=" overflow-hidden rounded-2xl ">
+          <img src="../assets/6.jpg" alt="" class="rounded-2xl transition-all duration-500 ease-in-out hover:translate-y-1 w-full">
+        </div>
+        <div class=" overflow-hidden rounded-2xl ">
+          <img src="../assets/7.jpg" alt="" class="rounded-2xl transition-all duration-500 ease-in-out hover:translate-y-1 w-full">
+        </div>
+     </div>
+  </div>
+</section>
+
+<section class="bg-[#fbfaf9] pt-1 pb-1" id="contact">
+  <div class="p-4 m-4 sm:m-12 flex flex-col md:flex-row justify-between items-center">
+    <div class="flex flex-col md:flex-row justify-between items-start gap-4 md:gap-8">
+      <div class="p-2 flex justify-between items-center transition-all duration-500 ease-in-out hover:translate-y-1 gap-4">
+      <div class="bg-amber-600 rounded-full px-4 py-2 w-12 h-12 flex justify-center items-center text-white transition-all duration-500 ease-in-out hover:translate-y-1">
+        <span><i class="fa fa-map-marker" aria-hidden="true"></i></span>
+      </div>
+      <div>
+        <span class="text-amber-600 font-bold text-sm ">FIND</span>
+        <p class="text-gray-700">123 Anywhere St, Cityville, CA</p>
+      </div>
+    </div>
+    <div class="p-2 flex justify-between items-center transition-all duration-500 ease-in-out hover:translate-y-1 gap-4">
+      <div class="bg-amber-600 rounded-full px-4 py-2 w-12 h-12 flex justify-center items-center text-white"><span><i class="fa fa-phone" aria-hidden="true"></i></span></div>
+      <div class="flex flex-col">
+        <span class="text-amber-600 font-bold text-sm">CALL US</span>
+        <a href="tel:+1 (555) 123-4567" class="text-gray-700">+1 (555) 123-4567</a>
+      </div>
+    </div>
+    </div>
+    <div class="flex justify-center items-center mt-4 md:mt-0">
+      <button class="bg-amber-600 text-white border px-6 py-2 rounded-full hover:bg-white hover:border-amber-600 hover:text-amber-600">Book Your Table</button>
+    </div>
+  </div>
+</section>
+
+
+<footer class="">
+  <div class="grid grid-cols-1 md:grid-cols-3 justify-between items-center p-4 m-4 sm:m-12 gap-4">
+    <div class="p-2 md:mr-4">
+      <div class="flex items-center mb-2">
+        <img src="../assets/logo.png" alt="" class="h-12">
+        <h1 class="text-amber-600 font-bold">Kahin Bhi.</h1>
+      </div>
+      <div class="text-gray-700 mb-2">
+        <p>Casual bites. Big flavor. The neighborhood spot for gathering, laughing, and eating well.</p>
+      </div>
+      <div class="mt-8 text-white ">
+        <span class="inline-flex justify-center items-center h-12 w-12 rounded-full bg-amber-600 p-3 mr-4 shadow-lg transition-all duration-500 ease-in-out hover:translate-y-1">
+          <i class="fa fa-instagram" aria-hidden="true"></i>
+        </span>
+        <span class="inline-flex justify-center items-center h-12 w-12 rounded-full bg-amber-600 p-3 mr-4 shadow-lg transition-all duration-500 ease-in-out hover:translate-y-1">
+          <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+        <span class="inline-flex justify-center items-center h-12 w-12 rounded-full bg-amber-600 p-3 mr-4 shadow-lg transition-all duration-500 ease-in-out hover:translate-y-1">
+          <i class="fa fa-youtube" aria-hidden="true"></i>
+        </span>
+        
+      </div>
+    </div>
+
+    <div class="p-2 md:mr-4">
+      <h1 class="text-amber-600 font-bold mb-3">QUICK LINKS</h1>
+      <ul class="">
+        <li class="text-gray-700 mb-2 transition-all duration-500 ease-in-out hover:translate-y-1"><a href="#" class="no-underline">Home</a></li>
+        <li class="text-gray-700 mb-2 transition-all duration-500 ease-in-out hover:translate-y-1"><a href="#" class="no-underline">About</a></li>
+        <li class="text-gray-700 mb-2 transition-all duration-500 ease-in-out hover:translate-y-1"><a href="#" class="no-underline">Gallery</a></li>
+        <li class="text-gray-700 mb-2 transition-all duration-500 ease-in-out hover:translate-y-1"><a href="#" class="no-underline">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="p-2 md:mr-4">
+      <h1 class="text-amber-600 font-bold mb-3">VISIT US</h1>
+      <p class="mb-2 transition-all duration-500 ease-in-out hover:translate-y-1"><span class="inline-flex justify-center items-center h-8 w-8 bg-amber-600 rounded-full text-white mr-2"><i class="fa fa-location-arrow" aria-hidden="true"></i></span>123 Anywhere St, Cityville, CA 90210</p>
+      <a class="block mb-2 transition-all duration-500 ease-in-out hover:translate-y-1" href="tel:+1 (555) 123-4567"><span class="inline-flex justify-center items-center h-8 w-8 bg-amber-600 rounded-full text-white mr-2"><i class="fa fa-volume-control-phone" aria-hidden="true"></i></span>+1 (555) 123-4567</a>
+      <p class="mb-2 transition-all duration-500 ease-in-out hover:translate-y-1"><span class="inline-flex justify-center items-center h-8 w-8 bg-amber-600 rounded-full text-white mr-2"><i class="fa fa-clock-o" aria-hidden="true"></i></span> Mon-Sun 9:00 AM - 10:00 PM</p>
+    </div>
+  </div>
+  <p class="text-center text-white px-4 py-8 bg-amber-600">© 2024 Kahin Bhi. All rights reserved.</p>
+</footer>
+
+</body>
+
+</html>
+
+
